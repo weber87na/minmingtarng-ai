@@ -4,7 +4,14 @@ YouTube 頻道 [@minmingtarng](https://www.youtube.com/@minmingtarng) 影片的�
 
 - 產生方式：本機 Whisper（faster-whisper large-v3-turbo）轉錄，轉台灣繁體並以頻道專名詞表校對
 - 字幕為 AI 轉錄，可能有誤聽與專有名詞錯誤，引用前請對照原影片
-- 進度：83 / 236 支（持續補齊中）
+- 進度：87 / 236 支（持續補齊中）
+
+## 唐新民風格 Skill
+
+`skill/minmingtarng/` 是由上述字幕蒸餾出的唐新民說話風格 skill（第一版，蒸餾自 86 支短片快照、去重後 62 支獨立語料）：
+- `skill/minmingtarng/SKILL.md`：使用規則與核心風格（自包含）
+- `skill/minmingtarng/references/persona.md`：完整風格檔案、詞頻統計與範例原話出處
+- 產出為 AI 風格模仿、非本人發言；236 支字幕完成後將重新蒸餾
 
 ## 字幕清單
 
@@ -15,7 +22,7 @@ YouTube 頻道 [@minmingtarng](https://www.youtube.com/@minmingtarng) 影片的�
 - [[MEGA]中華尚族 偉大復興](https://www.youtube.com/watch?v=cIGXQgaVR1Q) — `subtitles/[MEGA]中華尚族 偉大復興 [cIGXQgaVR1Q].srt`
 - [[中華尚族偉大復興] 少年東方運動 M E GA :Make East Great Again](https://www.youtube.com/watch?v=Szsidcpz1zE) — `subtitles/[中華尚族偉大復興] 少年東方運動 M E GA Make East Great Again [Szsidcpz1zE].srt`
 - [[推背圖]相將玉兔聖人出 紫薇星明唐新民](https://www.youtube.com/watch?v=fvS3qGJ6jV0) — `subtitles/[推背圖]相將玉兔聖人出 紫薇星明唐新民 [fvS3qGJ6jV0].srt`
-- [[玉兔金雞會]金雞鄭麗文 徵召 玉兔唐新民 代表國民黨出戰2028總統  ](https://www.youtube.com/watch?v=1GE1hyf3KfQ) — `subtitles/[玉兔金雞會]金雞鄭麗文 徵召 玉兔唐新民 代表國民黨出戰2028總統 [1GE1hyf3KfQ].srt`
+- [[玉兔金雞會]金雞鄭麗文 徵召 玉兔唐新民 代表國民黨出戰2028總統](https://www.youtube.com/watch?v=1GE1hyf3KfQ) — `subtitles/[玉兔金雞會]金雞鄭麗文 徵召 玉兔唐新民 代表國民黨出戰2028總統 [1GE1hyf3KfQ].srt`
 - [[臺北市長選後感言](三）共濟和衷卻大難 原璧應難趙氏收](https://www.youtube.com/watch?v=B-xvATsnx6M) — `subtitles/[臺北市長選後感言](三）共濟和衷卻大難 原璧應難趙氏收 [B-xvATsnx6M].srt`
 - [[臺北市長選後感言](五）建中正邪大内戰](https://www.youtube.com/watch?v=_6RxYiQfJdY) — `subtitles/[臺北市長選後感言](五）建中正邪大内戰 [_6RxYiQfJdY].srt`
 - [[臺北市長選後感言](四）毀滅臺灣執行者 共濟特務沈伯洋 沉人白洋涮人肉 虎頭希夷外星人](https://www.youtube.com/watch?v=-6DILP9bZV0) — `subtitles/[臺北市長選後感言](四）毀滅臺灣執行者 共濟特務沈伯洋 沉人白洋涮人肉 虎頭希夷外星人 [-6DILP9bZV0].srt`
@@ -35,6 +42,10 @@ YouTube 頻道 [@minmingtarng](https://www.youtube.com/@minmingtarng) 影片的�
 - [卯午之間  厥象維離](https://www.youtube.com/watch?v=JEQtAdtdKo4) — `subtitles/卯午之間 厥象維離 [JEQtAdtdKo4].srt`
 - [天不絕人人絕天 市長 提名共濟美特務 沉入白洋沈伯洋](https://www.youtube.com/watch?v=JMkYqNMYTBc) — `subtitles/天不絕人人絕天 市長 提名共濟美特務 沉入白洋沈伯洋 [JMkYqNMYTBc].srt`
 - [天不絕人人絕天 市長 提名共濟美特務 沉入白洋沈伯洋](https://www.youtube.com/watch?v=UZ7KxY8QnWI) — `subtitles/天不絕人人絕天 市長 提名共濟美特務 沉入白洋沈伯洋 [UZ7KxY8QnWI].srt`
+- [天命 順天休命唐明民 坤順而感蔡英文 天命在蔡英文唐明民聯手2026台北市長 王義川義言一出見英明  坤順而感蔡英文 順天休命唐明民](https://www.youtube.com/watch?v=VTrc_qsLmSc) — `subtitles/天命 順天休命唐明民 坤順而感蔡英文 天命在蔡英文唐明民聯手2026台北市長 王義川義言一出見英明 坤順而感蔡英文 順天休命唐明民 [VTrc_qsLmSc].srt`
+- [天命: 順天休命唐明民 坤順而感蔡英文 天命在蔡英文唐明民聯手2026台北市長 王義川義言一出見英明  坤順而感蔡英文 順天休命唐明民](https://www.youtube.com/watch?v=aIRYw7qRCg8) — `subtitles/天命 順天休命唐明民 坤順而感蔡英文 天命在蔡英文唐明民聯手2026台北市長 王義川義言一出見英明 坤順而感蔡英文 順天休命唐明民 [aIRYw7qRCg8].srt`
+- [天命 順天休命唐明民 坤順而感蔡英文 天命在蔡英文唐明民聯手2026台北市長 王義川義言一出見英明  坤順而感蔡英文 順天休命唐明民](https://www.youtube.com/watch?v=qTAEu2YFwM0) — `subtitles/天命 順天休命唐明民 坤順而感蔡英文 天命在蔡英文唐明民聯手2026台北市長 王義川義言一出見英明 坤順而感蔡英文 順天休命唐明民 [qTAEu2YFwM0].srt`
+- [天命: 順天休命唐明民&坤順而感蔡英文 -天命在蔡英文唐明民聯手2026台北市長- 王義川義言一出見英明  坤順而感蔡英文 順天休命唐明民](https://www.youtube.com/watch?v=kWKZ9_30Ji8) — `subtitles/天命 順天休命唐明民&坤順而感蔡英文 -天命在蔡英文唐明民聯手2026台北市長- 王義川義言一出見英明 坤順而感蔡英文 順天休命唐明民 [kWKZ9_30Ji8].srt`
 - [天命2026  卜年一六 五人同卜  順天休命唐明民 坤順而感蔡英文](https://www.youtube.com/watch?v=JV71HSEUTUk) — `subtitles/天命2026 卜年一六 五人同卜 順天休命唐明民 坤順而感蔡英文 [JV71HSEUTUk].srt`
 - [天命2026 : 卜年一六 五人同卜  順天休命唐明民 坤順而感蔡英文](https://www.youtube.com/watch?v=TXD343PR8EA) — `subtitles/天命2026 卜年一六 五人同卜 順天休命唐明民 坤順而感蔡英文 [TXD343PR8EA].srt`
 - [天命聖人真龍天子唐習會 - 順天休命南皇北習皇習會](https://www.youtube.com/watch?v=RWx9NEb5o0Q) — `subtitles/天命聖人真龍天子唐習會 - 順天休命南皇北習皇習會 [RWx9NEb5o0Q].srt`
