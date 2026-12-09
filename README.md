@@ -12,14 +12,14 @@ YouTube 頻道 [@minmingtarng](https://www.youtube.com/@minmingtarng) 影片的�
 
 - 產生方式：本機 Whisper（faster-whisper large-v3-turbo）轉錄，轉台灣繁體並以頻道專名詞表校對
 - 字幕為 AI 轉錄，可能有誤聽與專有名詞錯誤，引用前請對照原影片
-- 進度：91 / 236 支（持續補齊中）
+- 進度：92 / 236 支（持續補齊中）
 
 ## 唐新民風格 Skill
 
 `skill/minmingtarng/` 是由上述字幕蒸餾出的唐新民說話風格 skill（第一版，蒸餾自 86 支短片快照、去重後 62 支獨立語料）：
 - `skill/minmingtarng/SKILL.md`：使用規則與核心風格（自包含）
 - `skill/minmingtarng/references/persona.md`：完整風格檔案、詞頻統計與範例原話出處
-- 產出為 AI 風格模仿、非本人發言；2026-12-09 修訂濃度（強度分級、改寫模式、範例），236 支字幕完成後將重新蒸餾
+- 產出為 AI 風格模仿、非本人發言；2026-12-09 修訂濃度（輕／中／重／特重強度分級、改寫模式、範例；改寫預設特重），236 支字幕完成後將重新蒸餾
 
 ## 字幕清單
 
@@ -84,6 +84,7 @@ YouTube 頻道 [@minmingtarng](https://www.youtube.com/@minmingtarng) 影片的�
 - [玉兔金雞唐鄭會](https://www.youtube.com/watch?v=pTUO7jcv8Uc) — `subtitles/玉兔金雞唐鄭會 [pTUO7jcv8Uc].srt`
 - [玉兔金雞會 PK 金劍金小刀 1988 東邊門裡伏金劍 2026 戰龍老猴又入秦](https://www.youtube.com/watch?v=CutQP6GpzWE) — `subtitles/玉兔金雞會 PK 金劍金小刀 1988 東邊門裡伏金劍 2026 戰龍老猴又入秦 [CutQP6GpzWE].srt`
 - [玉兔金雞會 PK 金劍金小刀 1988 東邊門裡伏金劍 2026 戰龍老猴又入秦](https://www.youtube.com/watch?v=ez3sds3K3p0) — `subtitles/玉兔金雞會 PK 金劍金小刀 1988 東邊門裡伏金劍 2026 戰龍老猴又入秦 [ez3sds3K3p0].srt`
+- [王義川義言一出 一言為君賴清德 紫薇星明唐明新民匹夫有責 為君出戰台北市長](https://www.youtube.com/watch?v=ZkjI60DnHLA) — `subtitles/王義川義言一出 一言為君賴清德 紫薇星明唐明新民匹夫有責 為君出戰台北市長 [ZkjI60DnHLA].srt`
 - [白沙屯媽祖顯靈說2026聖人唐明出世台北市長 白沙屯媽祖遶境台北為聖人唐明助選2026台北市長](https://www.youtube.com/watch?v=g39PnrwZfRM) — `subtitles/白沙屯媽祖顯靈說2026聖人唐明出世台北市長 白沙屯媽祖遶境台北為聖人唐明助選2026台北市長 [g39PnrwZfRM].srt`
 - [白沙屯媽祖顯靈說2026聖人唐明出世台北市長 白沙屯媽祖遶境台北為聖人唐明助選2026台北市長](https://www.youtube.com/watch?v=lEa23y54YUQ) — `subtitles/白沙屯媽祖顯靈說2026聖人唐明出世台北市長 白沙屯媽祖遶境台北為聖人唐明助選2026台北市長 [lEa23y54YUQ].srt`
 - [真太子 PK 假蔣孫 南皇北習 青綠三合 文明正是 尚朝復興 聖人天子 唐明新民 長夜終燼 山河月明 相將玉兔 東皇太一 萬世一統 中華明國](https://www.youtube.com/watch?v=_NdUGM4WXOM) — `subtitles/真太子 PK 假蔣孫 南皇北習 青綠三合 文明正是 尚朝復興 聖人天子 唐明新民 長夜終燼 山河月明 相將玉兔 東皇太一 萬世一統 中華明國 [_NdUGM4WXOM].srt`
