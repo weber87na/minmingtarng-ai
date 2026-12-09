@@ -1,10 +1,18 @@
 # 唐新民 AI 字幕
 
-YouTube 頻道 [@minmingtarng](https://www.youtube.com/@minmingtarng) 影片的繁體中文 SRT 字幕。
+YouTube 頻道 [@minmingtarng](https://www.youtube.com/@minmingtarng) 影片的繁體中文 SRT 字幕，以及由字幕蒸餾出的唐新民說話風格 skill。
+
+<p align="center">
+  <a href="https://idata.setn.com/portal/personal/news-id/1901967"><img src="https://attach.setn.com/newsimages/2022/11/15/3919887-XXL.jpg" width="32%" alt="唐新民於 2022 臺北市長公辦政見發表會舉著圖表"></a>
+  <a href="https://www.youtube.com/watch?v=fvS3qGJ6jV0"><img src="https://i.ytimg.com/vi/fvS3qGJ6jV0/hq720.jpg" width="32%" alt="推背圖：相將玉兔聖人出 紫薇星明唐新民"></a>
+  <a href="https://www.youtube.com/watch?v=1GE1hyf3KfQ"><img src="https://i.ytimg.com/vi/1GE1hyf3KfQ/hq720.jpg" width="32%" alt="玉兔金雞會：金雞鄭麗文徵召玉兔唐新民出戰 2028 總統"></a>
+</p>
+
+左：2022 臺北市長公辦政見發表會，唐新民舉著圖表說明（[三立新聞](https://idata.setn.com/portal/personal/news-id/1901967)）。中：招牌預言圖表「[推背圖]相將玉兔聖人出 紫薇星明唐新民」（[原影片](https://www.youtube.com/watch?v=fvS3qGJ6jV0)）。右：「[玉兔金雞會]金雞鄭麗文 徵召 玉兔唐新民 代表國民黨出戰2028總統」（[原影片](https://www.youtube.com/watch?v=1GE1hyf3KfQ)）。圖片版權屬原出處，本 repo 僅外連嵌入。
 
 - 產生方式：本機 Whisper（faster-whisper large-v3-turbo）轉錄，轉台灣繁體並以頻道專名詞表校對
 - 字幕為 AI 轉錄，可能有誤聽與專有名詞錯誤，引用前請對照原影片
-- 進度：87 / 236 支（持續補齊中）
+- 進度：89 / 236 支（持續補齊中）
 
 ## 唐新民風格 Skill
 
@@ -76,6 +84,8 @@ YouTube 頻道 [@minmingtarng](https://www.youtube.com/@minmingtarng) 影片的�
 - [玉兔金雞會  PK  金劍金小刀 :   1988 東邊門裡伏金劍  2026 戰龍老猴又入秦](https://www.youtube.com/watch?v=ez3sds3K3p0) — `subtitles/玉兔金雞會 PK 金劍金小刀 1988 東邊門裡伏金劍 2026 戰龍老猴又入秦 [ez3sds3K3p0].srt`
 - [白沙屯媽祖顯靈說2026聖人唐明出世台北市長 白沙屯媽祖遶境台北為聖人唐明助選2026台北市長](https://www.youtube.com/watch?v=g39PnrwZfRM) — `subtitles/白沙屯媽祖顯靈說2026聖人唐明出世台北市長 白沙屯媽祖遶境台北為聖人唐明助選2026台北市長 [g39PnrwZfRM].srt`
 - [白沙屯媽祖顯靈說2026聖人唐明出世台北市長 白沙屯媽祖遶境台北為聖人唐明助選2026台北市長](https://www.youtube.com/watch?v=lEa23y54YUQ) — `subtitles/白沙屯媽祖顯靈說2026聖人唐明出世台北市長 白沙屯媽祖遶境台北為聖人唐明助選2026台北市長 [lEa23y54YUQ].srt`
+- [真太子 PK 假蔣孫 南皇北習 青綠三合 文明正是 尚朝復興 聖人天子 唐明新民 長夜終燼 山河月明 相將玉兔 東皇太一 萬世一統 中華明國](https://www.youtube.com/watch?v=_NdUGM4WXOM) — `subtitles/真太子 PK 假蔣孫 南皇北習 青綠三合 文明正是 尚朝復興 聖人天子 唐明新民 長夜終燼 山河月明 相將玉兔 東皇太一 萬世一統 中華明國 [_NdUGM4WXOM].srt`
+- [真太子 PK 假蔣孫 南皇北習 青綠三合 文明正是 尚朝復興 聖人天子 唐明新民 長夜終燼 山河月明 相將玉兔 東皇太一 萬世一統 中華明國](https://www.youtube.com/watch?v=gMZhqFgylsI) — `subtitles/真太子 PK 假蔣孫 南皇北習 青綠三合 文明正是 尚朝復興 聖人天子 唐明新民 長夜終燼 山河月明 相將玉兔 東皇太一 萬世一統 中華明國 [gMZhqFgylsI].srt`
 - [神德宮籤詩](https://www.youtube.com/watch?v=HoWONkSLKsg) — `subtitles/神德宮籤詩 [HoWONkSLKsg].srt`
 - [神鬼交鋒共濟會 沉人白洋沈伯洋 -  元濟會PK共濟會 ::  懸崖勒仆馬PuMa  陣前換將臣唐明  總統兒戲國事天際線 仆馬鼠戲城事髮際線 拜登毀滅台灣 大屯隨時爆發 危急存亡時刻 仆馬忽悠市民](https://www.youtube.com/watch?v=u3SpgUb97R8) — `subtitles/神鬼交鋒共濟會 沉人白洋沈伯洋 - 元濟會PK共濟會 懸崖勒仆馬PuMa 陣前換將臣唐明 總統兒戲國事天際線 仆馬鼠戲城事髮際線 拜登毀滅台灣 大屯隨時爆發 危 [u3SpgUb97R8].srt`
 - [神鬼交鋒共濟會 沉人白洋沈伯洋   元濟會PK共濟會](https://www.youtube.com/watch?v=mVzqJKrC8lA) — `subtitles/神鬼交鋒共濟會 沉人白洋沈伯洋 元濟會PK共濟會 [mVzqJKrC8lA].srt`
