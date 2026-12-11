@@ -12,7 +12,7 @@ YouTube 頻道 [@minmingtarng](https://www.youtube.com/@minmingtarng) 影片的�
 
 - 產生方式：本機 Whisper（faster-whisper large-v3-turbo）轉錄，轉台灣繁體並以頻道專名詞表校對
 - 字幕為 AI 轉錄，可能有誤聽與專有名詞錯誤，引用前請對照原影片
-- 進度：200 / 236 支（持續補齊中）
+- 進度：206 / 236 支（持續補齊中）
 
 ## 唐新民風格 Skill
 
@@ -65,7 +65,9 @@ YouTube 頻道 [@minmingtarng](https://www.youtube.com/@minmingtarng) 影片的�
 - [元濟會聖人PK共濟會特務-金烏隱匿白洋中沉入白洋沈伯洋-2026台北市長三角督-三勢盟聖人天子唐明民PK民進黨共濟特務沈伯洋PK國民黨假冒蔣孫郭萬安-神鬼交鋒共濟會 沉人白洋沈伯洋-元濟會PK共濟會](https://www.youtube.com/watch?v=NA8u0_zC8HQ) — `subtitles/元濟會聖人PK共濟會特務-金烏隱匿白洋中沉入白洋沈伯洋-2026台北市長三角督-三勢盟聖人天子唐明民PK民進黨共濟特務沈伯洋PK國民黨假冒蔣孫郭萬安-神鬼交鋒共 [NA8u0_zC8HQ].srt`
 - [共濟會在台灣 文明聖戰總攬圖](https://www.youtube.com/watch?v=BQV9QQphymw) — `subtitles/共濟會在台灣 文明聖戰總攬圖 [BQV9QQphymw].srt`
 - [共濟會在台灣 文明聖戰總攬圖](https://www.youtube.com/watch?v=p5KlTUcI6es) — `subtitles/共濟會在台灣 文明聖戰總攬圖 [p5KlTUcI6es].srt`
+- [共濟會在台灣 文明聖戰總攬圖  東皇太一紫薇星 唐明新民真太子 鞹 假蔣孫郭蔣萬安    拒不受拜 蔣經國香爐搖擺不受馬英九跪拜&法鼓山紅繩擺蕩不受鄭麗文祈福](https://www.youtube.com/watch?v=kq0nP1hUnRk) — `subtitles/共濟會在台灣 文明聖戰總攬圖 東皇太一紫薇星 唐明新民真太子 鞹 假蔣孫郭蔣萬安 拒不受拜 蔣經國香爐搖擺不受馬英九跪拜&法鼓山紅繩擺蕩不受鄭麗文祈福 [kq0nP1hUnRk].srt`
 - [共濟會已實質控制海峽論壇兩岸智庫論壇](https://www.youtube.com/watch?v=T9Tm8Tq66fo) — `subtitles/共濟會已實質控制海峽論壇兩岸智庫論壇 [T9Tm8Tq66fo].srt`
+- [共濟會已實質控制海峽論壇兩岸智庫論壇: 聖人天子唐明台北政經奇蹟化台灣毀滅危機為台北奇蹟轉機;  建設兩岸共同體 南皇北習皇習會; 從『三星堆考古謎思』締造『中华奇蹟』的共同文化『尚書尚朝 皇家尚學』](https://www.youtube.com/watch?v=leSAkPwU6G8) — `subtitles/共濟會已實質控制海峽論壇兩岸智庫論壇 聖人天子唐明台北政經奇蹟化台灣毀滅危機為台北奇蹟轉機; 建設兩岸共同體 南皇北習皇習會; 從『三星堆考古謎思』締造『中华奇 [leSAkPwU6G8].srt`
 - [北市長  皇習會 紫薇新民 順天休命](https://www.youtube.com/watch?v=pzj7_99i0nk) — `subtitles/北市長 皇習會 紫薇新民 順天休命 [pzj7_99i0nk].srt`
 - [南皇北習皇習會 ㊣ 玉兔金雞唐鄭會](https://www.youtube.com/watch?v=0zpo3-KezUY) — `subtitles/南皇北習皇習會 ㊣ 玉兔金雞唐鄭會 [0zpo3-KezUY].srt`
 - [南皇北習皇習會 ㊣ 玉兔金雞唐鄭會](https://www.youtube.com/watch?v=p8jDt0RmQOE) — `subtitles/南皇北習皇習會 ㊣ 玉兔金雞唐鄭會 [p8jDt0RmQOE].srt`
@@ -113,6 +115,7 @@ YouTube 頻道 [@minmingtarng](https://www.youtube.com/@minmingtarng) 影片的�
 - [安鼠之亂安禄山  沉入白洋沈伯洋 洗此大恥大罷免 木火金水無北土 南皇北習皇習會 三勢盟衝決封鎖 毀滅台灣共濟特務 沉入白洋沈伯洋政治死亡 若不易將唐明新民 綠營全歼曹賴殉葬](https://www.youtube.com/watch?v=V6tFPm58wao) — `subtitles/安鼠之亂安禄山 沉入白洋沈伯洋 洗此大恥大罷免 木火金水無北土 南皇北習皇習會 三勢盟衝決封鎖 毀滅台灣共濟特務 沉入白洋沈伯洋政治死亡 若不易將唐明新民 綠營 [V6tFPm58wao].srt`
 - [安鼠之亂安禄山  沉入白洋沈伯洋 洗此大恥大罷免 木火金水無北土   南皇北習皇習會 三勢盟衝決封鎖   毀滅台灣共濟特務 沉入白洋沈伯洋政治死亡 若不易將唐明新民 綠營全歼曹賴殉葬  天不絕人人絕天](https://www.youtube.com/watch?v=VtbHgtEu-Ek) — `subtitles/安鼠之亂安禄山 沉入白洋沈伯洋 洗此大恥大罷免 木火金水無北土 南皇北習皇習會 三勢盟衝決封鎖 毀滅台灣共濟特務 沉入白洋沈伯洋政治死亡 若不易將唐明新民 綠營 [VtbHgtEu-Ek].srt`
 - [安鼠之亂安禄山  沉入白洋沈伯洋 洗此大恥大罷免 木火金水無北土 南皇北習皇習會 三勢盟衝決封鎖 毀滅台灣共濟特務 沉入白洋沈伯洋政治死亡 若不易將唐明新民 綠營全歼曹賴殉葬](https://www.youtube.com/watch?v=jOFsyXkTN24) — `subtitles/安鼠之亂安禄山 沉入白洋沈伯洋 洗此大恥大罷免 木火金水無北土 南皇北習皇習會 三勢盟衝決封鎖 毀滅台灣共濟特務 沉入白洋沈伯洋政治死亡 若不易將唐明新民 綠營 [jOFsyXkTN24].srt`
+- [安鼠之亂安禄山  沉入白洋沈伯洋 洗此大恥大罷免 木火金水無北土   南皇北習皇習會 三勢盟衝決封鎖   毀滅台灣共濟特務 沉入白洋沈伯洋政治死亡 若不易將唐明新民 綠營全歼曹賴殉葬   天不絕人人絕](https://www.youtube.com/watch?v=zCsY1KEP7Gw) — `subtitles/安鼠之亂安禄山 沉入白洋沈伯洋 洗此大恥大罷免 木火金水無北土 南皇北習皇習會 三勢盟衝決封鎖 毀滅台灣共濟特務 沉入白洋沈伯洋政治死亡 若不易將唐明新民 綠營 [zCsY1KEP7Gw].srt`
 - [將軍一去 大樹飄零 唐明一去 三勢泡沫](https://www.youtube.com/watch?v=ItWt_fx6pFI) — `subtitles/將軍一去 大樹飄零 唐明一去 三勢泡沫 [ItWt_fx6pFI].srt`
 - [將軍一去 大樹飄零 唐明一去 三勢泡沫](https://www.youtube.com/watch?v=jYHyCklt4Dg) — `subtitles/將軍一去 大樹飄零 唐明一去 三勢泡沫 [jYHyCklt4Dg].srt`
 - [懸崖勒仆馬PuMa  陣前換將臣唐明  總統兒戲國事天際線 仆馬鼠戲城事髮際線 拜登毀滅台灣 大屯隨時爆發 危急存亡時刻 仆馬忽悠市民 犯罪學博士冒充都會學博士 安鼠安治起手勢 今日捉鼠明抓犯 犯罪學](https://www.youtube.com/watch?v=8Q6rIV5sOCs) — `subtitles/懸崖勒仆馬PuMa 陣前換將臣唐明 總統兒戲國事天際線 仆馬鼠戲城事髮際線 拜登毀滅台灣 大屯隨時爆發 危急存亡時刻 仆馬忽悠市民 犯罪學博士冒充都會學博士 安 [8Q6rIV5sOCs].srt`
@@ -127,8 +130,10 @@ YouTube 頻道 [@minmingtarng](https://www.youtube.com/@minmingtarng) 影片的�
 - [指鹿為馬 說馬成鹿 犯我强尚  去毛革郭皇習會](https://www.youtube.com/watch?v=f_rfRceRZuk) — `subtitles/指鹿為馬 說馬成鹿 犯我强尚 去毛革郭皇習會 [f_rfRceRZuk].srt`
 - [推背圖47&51象 王義川-義言一出見英明- 蔡英文唐明民 紫薇星明唐明民 一言為君北市長 2026台北市長選戰: 小英唐明青團青草 PK 郭蔣萬安藍營小草 – 黯黑力量 世紀陰謀 毀滅台灣 驚天騙局](https://www.youtube.com/watch?v=3o4VvvYm-2M) — `subtitles/推背圖47&51象 王義川-義言一出見英明- 蔡英文唐明民 紫薇星明唐明民 一言為君北市長 2026台北市長選戰 小英唐明青團青草 PK 郭蔣萬安藍營小草 – [3o4VvvYm-2M].srt`
 - [推背圖47&51象 王義川義言一出見英明蔡英文唐明民 紫薇星明唐明民 一言為君北市長 2026台北市長選戰 小英唐明青團青草 PK 郭蔣萬安藍營小草 – 黯黑力量世紀陰謀 毀滅台灣驚天騙局](https://www.youtube.com/watch?v=KN-JudGQq2k) — `subtitles/推背圖47&51象 王義川義言一出見英明蔡英文唐明民 紫薇星明唐明民 一言為君北市長 2026台北市長選戰 小英唐明青團青草 PK 郭蔣萬安藍營小草 – 黯黑力 [KN-JudGQq2k].srt`
+- [東南燼燬   新東南自保運動: 紫薇星明 東皇太一 唐明新民  王三錫命 順天休命 奉天承運  新北土城一貫道 老母令符全面動員支持 2026台北市長唐明新民  鞹革郭: 罷黜罷投大蛇共濟會員郭蔣萬安](https://www.youtube.com/watch?v=6RK_zLKWuQc) — `subtitles/東南燼燬 新東南自保運動 紫薇星明 東皇太一 唐明新民 王三錫命 順天休命 奉天承運 新北土城一貫道 老母令符全面動員支持 2026台北市長唐明新民 鞹革郭 罷 [6RK_zLKWuQc].srt`
 - [東南燼燬   新東南自保運動    鞹 革郭 罷黜罷投 大蛇共濟會員 午馬郭蔣萬安](https://www.youtube.com/watch?v=9yNSNkfj7O8) — `subtitles/東南燼燬 新東南自保運動 鞹 革郭 罷黜罷投 大蛇共濟會員 午馬郭蔣萬安 [9yNSNkfj7O8].srt`
 - [東南燼燬   新東南自保運動    鞹 革郭 罷黜罷投 大蛇共濟會員 午馬郭蔣萬安](https://www.youtube.com/watch?v=l9-CdTZbh_o) — `subtitles/東南燼燬 新東南自保運動 鞹 革郭 罷黜罷投 大蛇共濟會員 午馬郭蔣萬安 [l9-CdTZbh_o].srt`
+- [東南燼燬   新東南自保運動   鞹 革郭 罷黜罷投 大蛇共濟會員 午馬郭蔣萬安   共濟會在台灣 文明聖戰總攬圖  東皇太一紫薇星 唐明新民真太子 鞹 假蔣孫郭蔣萬安    拒不受拜 蔣經國香爐搖擺](https://www.youtube.com/watch?v=9mkS9xn3rQQ) — `subtitles/東南燼燬 新東南自保運動 鞹 革郭 罷黜罷投 大蛇共濟會員 午馬郭蔣萬安 共濟會在台灣 文明聖戰總攬圖 東皇太一紫薇星 唐明新民真太子 鞹 假蔣孫郭蔣萬安 拒不 [9mkS9xn3rQQ].srt`
 - [東方聖人 唐明新民 使命必達 搶救台灣](https://www.youtube.com/watch?v=KsJfpNBVjD4) — `subtitles/東方聖人 唐明新民 使命必達 搶救台灣 [KsJfpNBVjD4].srt`
 - [東方聖人 唐明新民 使命必達 搶救台灣](https://www.youtube.com/watch?v=QEQ281EVJPw) — `subtitles/東方聖人 唐明新民 使命必達 搶救台灣 [QEQ281EVJPw].srt`
 - [東方聖人 紫薇星明 唐明新民 文明復興 炎運中興 中華復興 唐明中興 一樣的統 不一樣的結局 玉兔唐新民萬世一統 台灣一統大陸 中华明国亞太同體世界大同; 金雞鄭麗文羌哪統一 大陸統一台灣 無產專政階](https://www.youtube.com/watch?v=1OcoEQNsFUc) — `subtitles/東方聖人 紫薇星明 唐明新民 文明復興 炎運中興 中華復興 唐明中興 一樣的統 不一樣的結局 玉兔唐新民萬世一統 台灣一統大陸 中华明国亞太同體世界大同; 金雞 [1OcoEQNsFUc].srt`
@@ -171,6 +176,7 @@ YouTube 頻道 [@minmingtarng](https://www.youtube.com/@minmingtarng) 影片的�
 - [真太子 鞹 假蔣孫   台北市長青綠合 :   鞹 - 唐武革郭 順天應人 紫薇聖人 唐明新民 唐武革郭 順天應人 東方聖人唐明新民 PK 拜習密約台灣協議   東方聖人 唐明新民 使命必達 搶救台灣](https://www.youtube.com/watch?v=iIXdEVMs5Mk) — `subtitles/真太子 鞹 假蔣孫 台北市長青綠合 鞹 - 唐武革郭 順天應人 紫薇聖人 唐明新民 唐武革郭 順天應人 東方聖人唐明新民 PK 拜習密約台灣協議 東方聖人 唐明 [iIXdEVMs5Mk].srt`
 - [真太子唐新民 PK 假蔣孫郭萬安   東皇太一紫薇星 真龍天子救世主   東皇太一 紫薇星明 陽復而治 晦極生明 拯患救難 是唯聖人](https://www.youtube.com/watch?v=B24T9RU_Tww) — `subtitles/真太子唐新民 PK 假蔣孫郭萬安 東皇太一紫薇星 真龍天子救世主 東皇太一 紫薇星明 陽復而治 晦極生明 拯患救難 是唯聖人 [B24T9RU_Tww].srt`
 - [真太子唐新民 PK 假蔣孫郭萬安   東皇太一紫薇星 真龍天子救世主   東皇太一 紫薇星明 陽復而治 晦極生明 拯患救難 是唯聖人](https://www.youtube.com/watch?v=oc_q24fatwE) — `subtitles/真太子唐新民 PK 假蔣孫郭萬安 東皇太一紫薇星 真龍天子救世主 東皇太一 紫薇星明 陽復而治 晦極生明 拯患救難 是唯聖人 [oc_q24fatwE].srt`
+- [真太子唐新民 PK 假蔣孫郭萬安:   東皇太一紫薇星 真龍天子救世主   東皇太一 紫薇星明 陽復而治 晦極生明 拯患救難 是唯聖人  東南燼燬   新東南自保運動   紫薇星明 東皇太一 唐明新民](https://www.youtube.com/watch?v=cmqjao2YpZU) — `subtitles/真太子唐新民 PK 假蔣孫郭萬安 東皇太一紫薇星 真龍天子救世主 東皇太一 紫薇星明 陽復而治 晦極生明 拯患救難 是唯聖人 東南燼燬 新東南自保運動 紫薇星明 [cmqjao2YpZU].srt`
 - [神德宮籤詩](https://www.youtube.com/watch?v=HoWONkSLKsg) — `subtitles/神德宮籤詩 [HoWONkSLKsg].srt`
 - [神鬼交鋒共濟會 沉人白洋沈伯洋 - 元濟會PK共濟會 - 懸崖勒仆馬PuMa  陣前換將臣唐明- 總統兒戲國事天際線 仆馬鼠戲城事髮際線 拜登毀滅台灣 大屯隨時爆發 危急存亡時刻 仆馬忽悠市民 犯罪學](https://www.youtube.com/watch?v=csDyZ44xw1E) — `subtitles/神鬼交鋒共濟會 沉人白洋沈伯洋 - 元濟會PK共濟會 - 懸崖勒仆馬PuMa 陣前換將臣唐明- 總統兒戲國事天際線 仆馬鼠戲城事髮際線 拜登毀滅台灣 大屯隨時爆 [csDyZ44xw1E].srt`
 - [神鬼交鋒共濟會 沉人白洋沈伯洋 -  元濟會PK共濟會 ::  懸崖勒仆馬PuMa  陣前換將臣唐明  總統兒戲國事天際線 仆馬鼠戲城事髮際線 拜登毀滅台灣 大屯隨時爆發 危急存亡時刻 仆馬忽悠市民](https://www.youtube.com/watch?v=u3SpgUb97R8) — `subtitles/神鬼交鋒共濟會 沉人白洋沈伯洋 - 元濟會PK共濟會 懸崖勒仆馬PuMa 陣前換將臣唐明 總統兒戲國事天際線 仆馬鼠戲城事髮際線 拜登毀滅台灣 大屯隨時爆發 危 [u3SpgUb97R8].srt`
