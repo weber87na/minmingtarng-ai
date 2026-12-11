@@ -12,7 +12,7 @@ YouTube 頻道 [@minmingtarng](https://www.youtube.com/@minmingtarng) 影片的�
 
 - 產生方式：本機 Whisper（faster-whisper large-v3-turbo）轉錄，轉台灣繁體並以頻道專名詞表校對
 - 字幕為 AI 轉錄，可能有誤聽與專有名詞錯誤，引用前請對照原影片
-- 進度：206 / 236 支（持續補齊中）
+- 進度：210 / 236 支（持續補齊中）
 
 ## 唐新民風格 Skill
 
@@ -161,6 +161,7 @@ YouTube 頻道 [@minmingtarng](https://www.youtube.com/@minmingtarng) 影片的�
 - [為全國民爭人格   為蔣家人清門戶  媽祖的慈悲  聖人的護佑  救台灣力量   權力與能量 山印已亮 磁場開啟 接通者生](https://www.youtube.com/watch?v=AiJnfpBv16Q) — `subtitles/為全國民爭人格 為蔣家人清門戶 媽祖的慈悲 聖人的護佑 救台灣力量 權力與能量 山印已亮 磁場開啟 接通者生 [AiJnfpBv16Q].srt`
 - [玉兔月上主 青團青青草   藍白綠通吃   中興少主 2026大選舉大成功](https://www.youtube.com/watch?v=TMNZ_EI6pWY) — `subtitles/玉兔月上主 青團青青草 藍白綠通吃 中興少主 2026大選舉大成功 [TMNZ_EI6pWY].srt`
 - [玉兔金雞唐鄭會](https://www.youtube.com/watch?v=pTUO7jcv8Uc) — `subtitles/玉兔金雞唐鄭會 [pTUO7jcv8Uc].srt`
+- [玉兔金雞會  PK  金劍金小刀 :  1988 東邊門裡伏金劍  2026 戰龍老猴又入秦   -航太神兵 相將玉兔 唐明新民 -  二次大戰日本 大海沉沉日已過 vs 三次大戰中共 金烏隱匿白洋中](https://www.youtube.com/watch?v=Nx1W7TVa97w) — `subtitles/玉兔金雞會 PK 金劍金小刀 1988 東邊門裡伏金劍 2026 戰龍老猴又入秦 -航太神兵 相將玉兔 唐明新民 - 二次大戰日本 大海沉沉日已過 vs 三次大 [Nx1W7TVa97w].srt`
 - [玉兔金雞會  PK  金劍金小刀   1988 東邊門裡伏金劍  2026 戰龍老猴又入秦](https://www.youtube.com/watch?v=CutQP6GpzWE) — `subtitles/玉兔金雞會 PK 金劍金小刀 1988 東邊門裡伏金劍 2026 戰龍老猴又入秦 [CutQP6GpzWE].srt`
 - [玉兔金雞會  PK  金劍金小刀 :   1988 東邊門裡伏金劍  2026 戰龍老猴又入秦](https://www.youtube.com/watch?v=ez3sds3K3p0) — `subtitles/玉兔金雞會 PK 金劍金小刀 1988 東邊門裡伏金劍 2026 戰龍老猴又入秦 [ez3sds3K3p0].srt`
 - [王義川義言一出   一言為君賴清德  紫薇星明唐明新民匹夫有責 為君出戰台北市長](https://www.youtube.com/watch?v=ZkjI60DnHLA) — `subtitles/王義川義言一出 一言為君賴清德 紫薇星明唐明新民匹夫有責 為君出戰台北市長 [ZkjI60DnHLA].srt`
@@ -197,6 +198,7 @@ YouTube 頻道 [@minmingtarng](https://www.youtube.com/@minmingtarng) 影片的�
 - [肉包打狗郭萬安  人肉包子沈伯洋 赣南子弟 經國核心 真太子 唐明新民 PK 假蔣孫 郭蔣萬安](https://www.youtube.com/watch?v=hME5Dmo4R6g) — `subtitles/肉包打狗郭萬安 人肉包子沈伯洋 赣南子弟 經國核心 真太子 唐明新民 PK 假蔣孫 郭蔣萬安 [hME5Dmo4R6g].srt`
 - [航太神兵 相將玉兔 唐明新民   二次大戰日本 大海沉沉日已過 vs 三次大戰中共 金烏隱匿白洋中](https://www.youtube.com/watch?v=JAFfRLOh_B8) — `subtitles/航太神兵 相將玉兔 唐明新民 二次大戰日本 大海沉沉日已過 vs 三次大戰中共 金烏隱匿白洋中 [JAFfRLOh_B8].srt`
 - [航太神兵 相將玉兔 唐明新民   二次大戰日本 大海沉沉日已過 vs 三次大戰中共 金烏隱匿白洋中](https://www.youtube.com/watch?v=i75TOGbBQVk) — `subtitles/航太神兵 相將玉兔 唐明新民 二次大戰日本 大海沉沉日已過 vs 三次大戰中共 金烏隱匿白洋中 [i75TOGbBQVk].srt`
+- [航太神兵 相將玉兔 唐明新民  :   二次大戰日本 大海沉沉日已過  vs  三次大戰中共 金烏隱匿白洋中;   青團尚青草 公民團體三勢盟  青青草自田間出  - 真太子唐新民 PK 假蔣孫郭萬安](https://www.youtube.com/watch?v=Mi8kOmfb0sU) — `subtitles/航太神兵 相將玉兔 唐明新民 二次大戰日本 大海沉沉日已過 vs 三次大戰中共 金烏隱匿白洋中; 青團尚青草 公民團體三勢盟 青青草自田間出 - 真太子唐新民 [Mi8kOmfb0sU].srt`
 - [藍營少主 死豹戰法 EARTH vs HEART  諧音 紫薇新民唐星明 pk 沉人白洋沈伯洋 拆字 美人西來拜登總統毀滅台灣計劃 有客西來共濟特務沈伯洋執行  滾沸洋流涮人肉  紫薇聖人唐新民救世主](https://www.youtube.com/watch?v=cwyTMjSvIu4) — `subtitles/藍營少主 死豹戰法 EARTH vs HEART 諧音 紫薇新民唐星明 pk 沉人白洋沈伯洋 拆字 美人西來拜登總統毀滅台灣計劃 有客西來共濟特務沈伯洋執行 滾 [cwyTMjSvIu4].srt`
 - [言而無信賴清德 說好的台北市長參選是大罷團體唐明新民優先呢 從 台中公園 到 台北凱道 我們一起走過的從前 歷史見證 反共正藍 與 保台青鳥 追殺迫害大分裂 復國黨 聖人天子唐明民 PK 民進黨 沉人](https://www.youtube.com/watch?v=pWkKy4UYvzI) — `subtitles/言而無信賴清德 說好的台北市長參選是大罷團體唐明新民優先呢 從 台中公園 到 台北凱道 我們一起走過的從前 歷史見證 反共正藍 與 保台青鳥 追殺迫害大分裂 復 [pWkKy4UYvzI].srt`
 - [貞太子 PK 假蔣孫  忠肝義胆蔣經國  PK  黯黑勢力共濟會  蔣家人後代不再從政㊥㊣唐家人皇家回歸主政](https://www.youtube.com/watch?v=368UgPoPWz8) — `subtitles/貞太子 PK 假蔣孫 忠肝義胆蔣經國 PK 黯黑勢力共濟會 蔣家人後代不再從政㊥㊣唐家人皇家回歸主政 [368UgPoPWz8].srt`
@@ -207,6 +209,8 @@ YouTube 頻道 [@minmingtarng](https://www.youtube.com/@minmingtarng) 影片的�
 - [雙北論壇皇習會 青綠泛綠大同盟 從『三星堆考古謎思』締造『中华奇蹟』的共同文化 『尚書尚朝 皇家尚學』的中原真龍天子 東方聖人從蔣經國『台灣文革』搶救回來的『台灣奇蹟』](https://www.youtube.com/watch?v=nvgNTy2gnjg) — `subtitles/雙北論壇皇習會 青綠泛綠大同盟 從『三星堆考古謎思』締造『中华奇蹟』的共同文化 『尚書尚朝 皇家尚學』的中原真龍天子 東方聖人從蔣經國『台灣文革』搶救回來的『台 [nvgNTy2gnjg].srt`
 - [雙羽主足翁頭白 南皇北習皇習會 百靈來朝羽皇王](https://www.youtube.com/watch?v=CiIupp2w0qo) — `subtitles/雙羽主足翁頭白 南皇北習皇習會 百靈來朝羽皇王 [CiIupp2w0qo].srt`
 - [雙羽主足翁頭白 南皇北習皇習會 百靈來朝羽皇王](https://www.youtube.com/watch?v=FN8QPX5TsfU) — `subtitles/雙羽主足翁頭白 南皇北習皇習會 百靈來朝羽皇王 [FN8QPX5TsfU].srt`
+- [雙羽主足翁頭白 南皇北習皇習會 百靈來朝羽皇王-玉兔金雞會PK金劍金小刀-1988 東邊門裡伏金劍2026 戰龍老猴又入秦-航太神兵相將玉兔唐明新民-二戰日本大海沉沉日已過vs三戰中共金烏隱匿白洋中](https://www.youtube.com/watch?v=RI98ApLC8mg) — `subtitles/雙羽主足翁頭白 南皇北習皇習會 百靈來朝羽皇王-玉兔金雞會PK金劍金小刀-1988 東邊門裡伏金劍2026 戰龍老猴又入秦-航太神兵相將玉兔唐明新民-二戰日本大 [RI98ApLC8mg].srt`
+- [青團尚青草 公民團體三勢盟  青青草自田間出 - 真太子唐新民 PK 假蔣孫郭萬安 - 東皇太一紫薇星 真龍天子救世主 -東皇太一 紫薇星明 陽復而治晦極生明 拯患救難是唯聖-東南燼燬-新東南自保運動](https://www.youtube.com/watch?v=kO5HLPl4doQ) — `subtitles/青團尚青草 公民團體三勢盟 青青草自田間出 - 真太子唐新民 PK 假蔣孫郭萬安 - 東皇太一紫薇星 真龍天子救世主 -東皇太一 紫薇星明 陽復而治晦極生明 拯 [kO5HLPl4doQ].srt`
 - [青團尚青草 公民團體三勢盟  青青草自田間出](https://www.youtube.com/watch?v=pLuKOcScUKQ) — `subtitles/青團尚青草 公民團體三勢盟 青青草自田間出 [pLuKOcScUKQ].srt`
 - [青團尚青草 公民團體三勢盟  青青草自田間出](https://www.youtube.com/watch?v=tkumIkPm-tk) — `subtitles/青團尚青草 公民團體三勢盟 青青草自田間出 [tkumIkPm-tk].srt`
 - [青團青青草  玉兔月上主  藍白綠通吃   中興少主 2026大選舉大成功](https://www.youtube.com/watch?v=oDvuEp8G1Hw) — `subtitles/青團青青草 玉兔月上主 藍白綠通吃 中興少主 2026大選舉大成功 [oDvuEp8G1Hw].srt`
