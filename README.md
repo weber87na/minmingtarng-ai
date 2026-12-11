@@ -12,7 +12,7 @@ YouTube 頻道 [@minmingtarng](https://www.youtube.com/@minmingtarng) 影片的�
 
 - 產生方式：本機 Whisper（faster-whisper large-v3-turbo）轉錄，轉台灣繁體並以頻道專名詞表校對
 - 字幕為 AI 轉錄，可能有誤聽與專有名詞錯誤，引用前請對照原影片
-- 進度：195 / 236 支（持續補齊中）
+- 進度：200 / 236 支（持續補齊中）
 
 ## 唐新民風格 Skill
 
@@ -89,6 +89,8 @@ YouTube 頻道 [@minmingtarng](https://www.youtube.com/@minmingtarng) 影片的�
 - [四假博士 藍營花痴 金雞亂舞 誤國殃民 :  為全國民爭人格   為蔣家人清門戶  媽祖的慈悲  聖人的護佑  救台灣力量   權力與能量 山印已亮 磁場開啟 接通者生](https://www.youtube.com/watch?v=GIVTpoYjjwQ) — `subtitles/四假博士 藍營花痴 金雞亂舞 誤國殃民 為全國民爭人格 為蔣家人清門戶 媽祖的慈悲 聖人的護佑 救台灣力量 權力與能量 山印已亮 磁場開啟 接通者生 [GIVTpoYjjwQ].srt`
 - [天不絕人人絕天 市長 提名共濟美特務 沉入白洋沈伯洋](https://www.youtube.com/watch?v=JMkYqNMYTBc) — `subtitles/天不絕人人絕天 市長 提名共濟美特務 沉入白洋沈伯洋 [JMkYqNMYTBc].srt`
 - [天不絕人人絕天 市長 提名共濟美特務 沉入白洋沈伯洋](https://www.youtube.com/watch?v=UZ7KxY8QnWI) — `subtitles/天不絕人人絕天 市長 提名共濟美特務 沉入白洋沈伯洋 [UZ7KxY8QnWI].srt`
+- [天不絕人人絕天 市長 提名共濟美特務 沉入白洋沈伯洋 言而無信賴清德 說好的台北市長參選是大罷團體唐明新民優先呢 2026台北市長三角督 三勢盟聖人天子唐明民 PK 民進黨共濟特務沈伯洋 PK 郭萬安](https://www.youtube.com/watch?v=hXLk-mfyPNI) — `subtitles/天不絕人人絕天 市長 提名共濟美特務 沉入白洋沈伯洋 言而無信賴清德 說好的台北市長參選是大罷團體唐明新民優先呢 2026台北市長三角督 三勢盟聖人天子唐明民 [hXLk-mfyPNI].srt`
+- [天不絕人人絕天 市長 提名共濟美特務 沉入白洋沈伯洋 言而無信賴清德 說好的台北市長參選是大罷團體唐明新民優先呢 2026台北市長三角督 三勢盟聖人天子唐明民 PK 民進黨共濟特務沈伯洋 PK 國民黨](https://www.youtube.com/watch?v=rXjtjBf5j_Q) — `subtitles/天不絕人人絕天 市長 提名共濟美特務 沉入白洋沈伯洋 言而無信賴清德 說好的台北市長參選是大罷團體唐明新民優先呢 2026台北市長三角督 三勢盟聖人天子唐明民 [rXjtjBf5j_Q].srt`
 - [天命 順天休命唐明民 坤順而感蔡英文 天命在蔡英文唐明民聯手2026台北市長 王義川義言一出見英明  坤順而感蔡英文 順天休命唐明民](https://www.youtube.com/watch?v=VTrc_qsLmSc) — `subtitles/天命 順天休命唐明民 坤順而感蔡英文 天命在蔡英文唐明民聯手2026台北市長 王義川義言一出見英明 坤順而感蔡英文 順天休命唐明民 [VTrc_qsLmSc].srt`
 - [天命: 順天休命唐明民 坤順而感蔡英文 天命在蔡英文唐明民聯手2026台北市長 王義川義言一出見英明  坤順而感蔡英文 順天休命唐明民](https://www.youtube.com/watch?v=aIRYw7qRCg8) — `subtitles/天命 順天休命唐明民 坤順而感蔡英文 天命在蔡英文唐明民聯手2026台北市長 王義川義言一出見英明 坤順而感蔡英文 順天休命唐明民 [aIRYw7qRCg8].srt`
 - [天命 順天休命唐明民 坤順而感蔡英文 天命在蔡英文唐明民聯手2026台北市長 王義川義言一出見英明  坤順而感蔡英文 順天休命唐明民](https://www.youtube.com/watch?v=qTAEu2YFwM0) — `subtitles/天命 順天休命唐明民 坤順而感蔡英文 天命在蔡英文唐明民聯手2026台北市長 王義川義言一出見英明 坤順而感蔡英文 順天休命唐明民 [qTAEu2YFwM0].srt`
@@ -106,6 +108,7 @@ YouTube 頻道 [@minmingtarng](https://www.youtube.com/@minmingtarng) 影片的�
 - [孫文興中 唐明中興 新民黨 新親民黨  新國民黨 唐宋發大家 宋楚瑜助青龍太子唐明新民回朝 卯午之間  厥象維離   真太子 鞹 假蔣孫   台北市長青綠合   鞹   唐武革郭 順天應人 紫薇聖人](https://www.youtube.com/watch?v=6RvNnoPDmME) — `subtitles/孫文興中 唐明中興 新民黨 新親民黨 新國民黨 唐宋發大家 宋楚瑜助青龍太子唐明新民回朝 卯午之間 厥象維離 真太子 鞹 假蔣孫 台北市長青綠合 鞹 唐武革郭 [6RvNnoPDmME].srt`
 - [安鼠之亂安禄山  沉入白洋沈伯洋 洗此大恥大罷免 木火金水無北土](https://www.youtube.com/watch?v=viowkKDRSGc) — `subtitles/安鼠之亂安禄山 沉入白洋沈伯洋 洗此大恥大罷免 木火金水無北土 [viowkKDRSGc].srt`
 - [安鼠之亂安禄山  沉入白洋沈伯洋 洗此大恥大罷免 木火金水無北土   南皇北習皇習會 三勢盟衝決封鎖   毀滅台灣共濟特務 沉入白洋沈伯洋政治死亡 若不易將唐明新民 綠營全歼曹賴殉葬   天不絕人人絕](https://www.youtube.com/watch?v=9_Jp4VPlpSo) — `subtitles/安鼠之亂安禄山 沉入白洋沈伯洋 洗此大恥大罷免 木火金水無北土 南皇北習皇習會 三勢盟衝決封鎖 毀滅台灣共濟特務 沉入白洋沈伯洋政治死亡 若不易將唐明新民 綠營 [9_Jp4VPlpSo].srt`
+- [安鼠之亂安禄山  沉入白洋沈伯洋 洗此大恥大罷免 木火金水無北土   南皇北習皇習會 三勢盟衝決封鎖   毀滅台灣共濟特務 沉入白洋沈伯洋政治死亡 若不易將唐明新民 綠營全歼曹賴殉葬   天不絕人人絕](https://www.youtube.com/watch?v=RT1bNXg58k8) — `subtitles/安鼠之亂安禄山 沉入白洋沈伯洋 洗此大恥大罷免 木火金水無北土 南皇北習皇習會 三勢盟衝決封鎖 毀滅台灣共濟特務 沉入白洋沈伯洋政治死亡 若不易將唐明新民 綠營 [RT1bNXg58k8].srt`
 - [安鼠之亂安禄山  沉入白洋沈伯洋 洗此大恥大罷免 木火金水無北土 南皇北習皇習會 三勢盟衝決封鎖 毀滅台灣共濟特務 沉入白洋沈伯洋政治死亡 若不易將唐明新民 綠營全歼曹賴殉葬](https://www.youtube.com/watch?v=TVWwirLhG8o) — `subtitles/安鼠之亂安禄山 沉入白洋沈伯洋 洗此大恥大罷免 木火金水無北土 南皇北習皇習會 三勢盟衝決封鎖 毀滅台灣共濟特務 沉入白洋沈伯洋政治死亡 若不易將唐明新民 綠營 [TVWwirLhG8o].srt`
 - [安鼠之亂安禄山  沉入白洋沈伯洋 洗此大恥大罷免 木火金水無北土 南皇北習皇習會 三勢盟衝決封鎖 毀滅台灣共濟特務 沉入白洋沈伯洋政治死亡 若不易將唐明新民 綠營全歼曹賴殉葬](https://www.youtube.com/watch?v=V6tFPm58wao) — `subtitles/安鼠之亂安禄山 沉入白洋沈伯洋 洗此大恥大罷免 木火金水無北土 南皇北習皇習會 三勢盟衝決封鎖 毀滅台灣共濟特務 沉入白洋沈伯洋政治死亡 若不易將唐明新民 綠營 [V6tFPm58wao].srt`
 - [安鼠之亂安禄山  沉入白洋沈伯洋 洗此大恥大罷免 木火金水無北土   南皇北習皇習會 三勢盟衝決封鎖   毀滅台灣共濟特務 沉入白洋沈伯洋政治死亡 若不易將唐明新民 綠營全歼曹賴殉葬  天不絕人人絕天](https://www.youtube.com/watch?v=VtbHgtEu-Ek) — `subtitles/安鼠之亂安禄山 沉入白洋沈伯洋 洗此大恥大罷免 木火金水無北土 南皇北習皇習會 三勢盟衝決封鎖 毀滅台灣共濟特務 沉入白洋沈伯洋政治死亡 若不易將唐明新民 綠營 [VtbHgtEu-Ek].srt`
@@ -146,6 +149,8 @@ YouTube 頻道 [@minmingtarng](https://www.youtube.com/@minmingtarng) 影片的�
 - [正統救國團 王者歸來 少主中興 青團青草青青草 公民團體救國團](https://www.youtube.com/watch?v=VWunSWtCyxI) — `subtitles/正統救國團 王者歸來 少主中興 青團青草青青草 公民團體救國團 [VWunSWtCyxI].srt`
 - [正統救國團 王者歸來 少主中興 青團青草青青草 公民團體救國團](https://www.youtube.com/watch?v=aPHiY8lJTZc) — `subtitles/正統救國團 王者歸來 少主中興 青團青草青青草 公民團體救國團 [aPHiY8lJTZc].srt`
 - [毀滅台灣共濟特務 沉入白洋沈伯洋政治死亡 若不易將唐明新民 綠營全歼曹賴殉葬](https://www.youtube.com/watch?v=5CNXZ8y2T7E) — `subtitles/毀滅台灣共濟特務 沉入白洋沈伯洋政治死亡 若不易將唐明新民 綠營全歼曹賴殉葬 [5CNXZ8y2T7E].srt`
+- [毀滅台灣共濟特務 沉入白洋沈伯洋政治死亡 若不易將唐明新民 綠營全歼曹賴殉葬   天不絕人人絕天 市長 提名共濟美特務 沉入白洋沈伯洋 言而無信賴清德 說好的台北市長參選是大罷團體唐明新民優先呢](https://www.youtube.com/watch?v=LbIrQSzeqV4) — `subtitles/毀滅台灣共濟特務 沉入白洋沈伯洋政治死亡 若不易將唐明新民 綠營全歼曹賴殉葬 天不絕人人絕天 市長 提名共濟美特務 沉入白洋沈伯洋 言而無信賴清德 說好的台北市 [LbIrQSzeqV4].srt`
+- [毀滅台灣共濟特務 沉入白洋沈伯洋政治死亡 若不易將唐明新民 綠營全歼曹賴殉葬   天不絕人人絕天 市長 提名共濟美特務 沉入白洋沈伯洋 言而無信賴清德 說好的台北市長參選是大罷團體唐明新民優先呢 ??](https://www.youtube.com/watch?v=rGHRIhBbg1Y) — `subtitles/毀滅台灣共濟特務 沉入白洋沈伯洋政治死亡 若不易將唐明新民 綠營全歼曹賴殉葬 天不絕人人絕天 市長 提名共濟美特務 沉入白洋沈伯洋 言而無信賴清德 說好的台北市 [rGHRIhBbg1Y].srt`
 - [沉入白洋沈伯洋:  戰猫PUMA虎頭蜥蜴人 - 美豹必死 有客西來-共濟特務美豹執行 美人西來-拜登總統毀滅台灣計劃](https://www.youtube.com/watch?v=DHg1N8Qvsrk) — `subtitles/沉入白洋沈伯洋 戰猫PUMA虎頭蜥蜴人 - 美豹必死 有客西來-共濟特務美豹執行 美人西來-拜登總統毀滅台灣計劃 [DHg1N8Qvsrk].srt`
 - [泛綠大同盟  操盤張俊宏 唐明北市長 南北皇習會  台灣民主化 亞太共同體](https://www.youtube.com/watch?v=3gKmWcQwkek) — `subtitles/泛綠大同盟 操盤張俊宏 唐明北市長 南北皇習會 台灣民主化 亞太共同體 [3gKmWcQwkek].srt`
 - [為全國民爭人格   為蔣家人清門戶  媽祖的慈悲  聖人的護佑  救台灣力量   權力與能量 山印已亮 磁場開啟 接通者生](https://www.youtube.com/watch?v=AiJnfpBv16Q) — `subtitles/為全國民爭人格 為蔣家人清門戶 媽祖的慈悲 聖人的護佑 救台灣力量 權力與能量 山印已亮 磁場開啟 接通者生 [AiJnfpBv16Q].srt`
