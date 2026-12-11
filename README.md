@@ -12,7 +12,7 @@ YouTube 頻道 [@minmingtarng](https://www.youtube.com/@minmingtarng) 影片的�
 
 - 產生方式：本機 Whisper（faster-whisper large-v3-turbo）轉錄，轉台灣繁體並以頻道專名詞表校對
 - 字幕為 AI 轉錄，可能有誤聽與專有名詞錯誤，引用前請對照原影片
-- 進度：210 / 236 支（持續補齊中）
+- 進度：211 / 236 支（持續補齊中）
 
 ## 唐新民風格 Skill
 
@@ -42,7 +42,7 @@ YouTube 頻道 [@minmingtarng](https://www.youtube.com/@minmingtarng) 影片的�
 - [[中華尚族偉大復興] 少年東方運動 M E GA :Make East Great Again](https://www.youtube.com/watch?v=Szsidcpz1zE) — `subtitles/[中華尚族偉大復興] 少年東方運動 M E GA Make East Great Again [Szsidcpz1zE].srt`
 - [[推背圖]相將玉兔聖人出 紫薇星明唐新民](https://www.youtube.com/watch?v=fvS3qGJ6jV0) — `subtitles/[推背圖]相將玉兔聖人出 紫薇星明唐新民 [fvS3qGJ6jV0].srt`
 - [[海報解說] 紫薇聖人唐新民 公辦政見會 講稿](https://www.youtube.com/watch?v=WQKuuVf_M9k) — `subtitles/[海報解說] 紫薇聖人唐新民 公辦政見會 講稿 [WQKuuVf_M9k].srt`
-- [[玉兔金雞會]金雞鄭麗文 徵召 玉兔唐新民 代表國民黨出戰2028總統](https://www.youtube.com/watch?v=1GE1hyf3KfQ) — `subtitles/[玉兔金雞會]金雞鄭麗文 徵召 玉兔唐新民 代表國民黨出戰2028總統 [1GE1hyf3KfQ].srt`
+- [[玉兔金雞會]金雞鄭麗文 徵召 玉兔唐新民 代表國民黨出戰2028總統  ](https://www.youtube.com/watch?v=1GE1hyf3KfQ) — `subtitles/[玉兔金雞會]金雞鄭麗文 徵召 玉兔唐新民 代表國民黨出戰2028總統 [1GE1hyf3KfQ].srt`
 - [[臺北市長選後感言](三）共濟和衷卻大難 原璧應難趙氏收](https://www.youtube.com/watch?v=B-xvATsnx6M) — `subtitles/[臺北市長選後感言](三）共濟和衷卻大難 原璧應難趙氏收 [B-xvATsnx6M].srt`
 - [[臺北市長選後感言](五）建中正邪大内戰](https://www.youtube.com/watch?v=_6RxYiQfJdY) — `subtitles/[臺北市長選後感言](五）建中正邪大内戰 [_6RxYiQfJdY].srt`
 - [[臺北市長選後感言](四）毀滅臺灣執行者 共濟特務沈伯洋 沉人白洋涮人肉 虎頭希夷外星人](https://www.youtube.com/watch?v=-6DILP9bZV0) — `subtitles/[臺北市長選後感言](四）毀滅臺灣執行者 共濟特務沈伯洋 沉人白洋涮人肉 虎頭希夷外星人 [-6DILP9bZV0].srt`
@@ -128,6 +128,7 @@ YouTube 頻道 [@minmingtarng](https://www.youtube.com/@minmingtarng) 影片的�
 - [拒不受拜 蔣經國香爐搖擺不受馬英九跪拜&法鼓山紅繩擺蕩不受鄭麗文祈福](https://www.youtube.com/watch?v=IxJJL6GXNW4) — `subtitles/拒不受拜 蔣經國香爐搖擺不受馬英九跪拜&法鼓山紅繩擺蕩不受鄭麗文祈福 [IxJJL6GXNW4].srt`
 - [指鹿為馬 說馬成鹿 犯我强尚  去毛革郭皇習會](https://www.youtube.com/watch?v=7OvBQS75At8) — `subtitles/指鹿為馬 說馬成鹿 犯我强尚 去毛革郭皇習會 [7OvBQS75At8].srt`
 - [指鹿為馬 說馬成鹿 犯我强尚  去毛革郭皇習會](https://www.youtube.com/watch?v=f_rfRceRZuk) — `subtitles/指鹿為馬 說馬成鹿 犯我强尚 去毛革郭皇習會 [f_rfRceRZuk].srt`
+- [指鹿為馬 說馬成鹿 犯我强尚  去毛革郭皇習會 雙羽主足翁頭白 南皇北習皇習會 百靈來朝羽皇王 -玉兔金雞會 PK 金劍金小刀-1988東邊門裡伏金劍 2026戰龍老猴又入秦-航太神兵相將玉兔唐明新民](https://www.youtube.com/watch?v=Gn0y7IQjJNI) — `subtitles/指鹿為馬 說馬成鹿 犯我强尚 去毛革郭皇習會 雙羽主足翁頭白 南皇北習皇習會 百靈來朝羽皇王 -玉兔金雞會 PK 金劍金小刀-1988東邊門裡伏金劍 2026戰 [Gn0y7IQjJNI].srt`
 - [推背圖47&51象 王義川-義言一出見英明- 蔡英文唐明民 紫薇星明唐明民 一言為君北市長 2026台北市長選戰: 小英唐明青團青草 PK 郭蔣萬安藍營小草 – 黯黑力量 世紀陰謀 毀滅台灣 驚天騙局](https://www.youtube.com/watch?v=3o4VvvYm-2M) — `subtitles/推背圖47&51象 王義川-義言一出見英明- 蔡英文唐明民 紫薇星明唐明民 一言為君北市長 2026台北市長選戰 小英唐明青團青草 PK 郭蔣萬安藍營小草 – [3o4VvvYm-2M].srt`
 - [推背圖47&51象 王義川義言一出見英明蔡英文唐明民 紫薇星明唐明民 一言為君北市長 2026台北市長選戰 小英唐明青團青草 PK 郭蔣萬安藍營小草 – 黯黑力量世紀陰謀 毀滅台灣驚天騙局](https://www.youtube.com/watch?v=KN-JudGQq2k) — `subtitles/推背圖47&51象 王義川義言一出見英明蔡英文唐明民 紫薇星明唐明民 一言為君北市長 2026台北市長選戰 小英唐明青團青草 PK 郭蔣萬安藍營小草 – 黯黑力 [KN-JudGQq2k].srt`
 - [東南燼燬   新東南自保運動: 紫薇星明 東皇太一 唐明新民  王三錫命 順天休命 奉天承運  新北土城一貫道 老母令符全面動員支持 2026台北市長唐明新民  鞹革郭: 罷黜罷投大蛇共濟會員郭蔣萬安](https://www.youtube.com/watch?v=6RK_zLKWuQc) — `subtitles/東南燼燬 新東南自保運動 紫薇星明 東皇太一 唐明新民 王三錫命 順天休命 奉天承運 新北土城一貫道 老母令符全面動員支持 2026台北市長唐明新民 鞹革郭 罷 [6RK_zLKWuQc].srt`
