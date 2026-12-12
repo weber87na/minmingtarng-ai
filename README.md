@@ -12,7 +12,7 @@ YouTube 頻道 [@minmingtarng](https://www.youtube.com/@minmingtarng) 影片的�
 
 - 產生方式：本機 Whisper（faster-whisper large-v3-turbo）轉錄，轉台灣繁體並以頻道專名詞表校對
 - 字幕為 AI 轉錄，可能有誤聽與專有名詞錯誤，引用前請對照原影片
-- 進度：215 / 236 支（持續補齊中）
+- 進度：216 / 236 支（持續補齊中）
 
 ## 唐新民風格 Skill
 
@@ -125,6 +125,7 @@ YouTube 頻道 [@minmingtarng](https://www.youtube.com/@minmingtarng) 影片的�
 - [懸崖勒仆馬PuMa  陣前換將臣唐明-總統兒戲國事天際線 仆馬鼠戲城事髮際線 拜登毀滅台灣 大屯隨時爆發 危急存亡時刻仆馬忽悠市民 犯罪學博士冒充都會學博士安鼠安治起手勢今日捉鼠明抓犯犯罪學長犯罪都](https://www.youtube.com/watch?v=A_KXZ3r5GkI) — `subtitles/懸崖勒仆馬PuMa 陣前換將臣唐明-總統兒戲國事天際線 仆馬鼠戲城事髮際線 拜登毀滅台灣 大屯隨時爆發 危急存亡時刻仆馬忽悠市民 犯罪學博士冒充都會學博士安鼠安 [A_KXZ3r5GkI].srt`
 - [我行我來 - 2026台北市長  :  孫文興中  唐明中興 中國而今有聖人 四夷重譯稱天子](https://www.youtube.com/watch?v=lNa4GgwNA_M) — `subtitles/我行我來 - 2026台北市長 孫文興中 唐明中興 中國而今有聖人 四夷重譯稱天子 [lNa4GgwNA_M].srt`
 - [我行我來2026台北市長  孫文興中  唐明中興 中國而今有聖人 四夷重譯稱天子](https://www.youtube.com/watch?v=BoCFsfxd-Fo) — `subtitles/我行我來2026台北市長 孫文興中 唐明中興 中國而今有聖人 四夷重譯稱天子 [BoCFsfxd-Fo].srt`
+- [我行我來2026台北市長  孫文興中  唐明中興 中國而今有聖人 四夷重譯稱天子 肉包打狗郭萬安  人肉包子沈伯洋 赣南子弟 經國核心 真太子 唐明新民 PK 假蔣孫 郭蔣萬安   南皇北習皇習會 ㊣](https://www.youtube.com/watch?v=PLC1lvYd66o) — `subtitles/我行我來2026台北市長 孫文興中 唐明中興 中國而今有聖人 四夷重譯稱天子 肉包打狗郭萬安 人肉包子沈伯洋 赣南子弟 經國核心 真太子 唐明新民 PK 假蔣孫 [PLC1lvYd66o].srt`
 - [拒不受拜 蔣經國香爐搖擺不受馬英九跪拜&法鼓山紅繩擺蕩不受鄭麗文祈福](https://www.youtube.com/watch?v=2lnqmY1-7Os) — `subtitles/拒不受拜 蔣經國香爐搖擺不受馬英九跪拜&法鼓山紅繩擺蕩不受鄭麗文祈福 [2lnqmY1-7Os].srt`
 - [拒不受拜 蔣經國香爐搖擺不受馬英九跪拜&法鼓山紅繩擺蕩不受鄭麗文祈福](https://www.youtube.com/watch?v=IxJJL6GXNW4) — `subtitles/拒不受拜 蔣經國香爐搖擺不受馬英九跪拜&法鼓山紅繩擺蕩不受鄭麗文祈福 [IxJJL6GXNW4].srt`
 - [指鹿為馬 說馬成鹿 犯我强尚  去毛革郭皇習會](https://www.youtube.com/watch?v=7OvBQS75At8) — `subtitles/指鹿為馬 說馬成鹿 犯我强尚 去毛革郭皇習會 [7OvBQS75At8].srt`
