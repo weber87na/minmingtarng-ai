@@ -12,7 +12,7 @@ YouTube 頻道 [@minmingtarng](https://www.youtube.com/@minmingtarng) 影片的�
 
 - 產生方式：本機 Whisper（faster-whisper large-v3-turbo）轉錄，轉台灣繁體並以頻道專名詞表校對
 - 字幕為 AI 轉錄，可能有誤聽與專有名詞錯誤，引用前請對照原影片
-- 進度：216 / 236 支（持續補齊中）
+- 進度：218 / 236 支（持續補齊中）
 
 ## 唐新民風格 Skill
 
@@ -106,6 +106,7 @@ YouTube 頻道 [@minmingtarng](https://www.youtube.com/@minmingtarng) 影片的�
 - [天命2026  卜年一六 五人同卜 順天休命唐明民 坤順而感蔡英文   天命 順天休命唐明民 坤順而感蔡英文 天命在蔡英文唐明民聯手2026台北市長 王義川義言一出見英明  坤順而感蔡英文 順天休命唐](https://www.youtube.com/watch?v=1-Y1vDixLUk) — `subtitles/天命2026 卜年一六 五人同卜 順天休命唐明民 坤順而感蔡英文 天命 順天休命唐明民 坤順而感蔡英文 天命在蔡英文唐明民聯手2026台北市長 王義川義言一出見 [1-Y1vDixLUk].srt`
 - [天命聖人真龍天子唐習會 - 順天休命南皇北習皇習會](https://www.youtube.com/watch?v=RWx9NEb5o0Q) — `subtitles/天命聖人真龍天子唐習會 - 順天休命南皇北習皇習會 [RWx9NEb5o0Q].srt`
 - [天命聖人真龍天子唐習會 順天休命南皇北習皇習會](https://www.youtube.com/watch?v=OVktUuqwEu0) — `subtitles/天命聖人真龍天子唐習會 順天休命南皇北習皇習會 [OVktUuqwEu0].srt`
+- [天命聖人真龍天子唐習會-順天休命南皇北習皇習會-我行我來2026台北市長- 孫文興中  唐明中興 中國而今有聖人 四夷重譯稱天子-肉包打狗郭萬安  人肉包子沈伯洋-赣南子弟 經國核心 真太子 唐明新民](https://www.youtube.com/watch?v=dEk9sPYF2ek) — `subtitles/天命聖人真龍天子唐習會-順天休命南皇北習皇習會-我行我來2026台北市長- 孫文興中 唐明中興 中國而今有聖人 四夷重譯稱天子-肉包打狗郭萬安 人肉包子沈伯洋- [dEk9sPYF2ek].srt`
 - [媽祖顯靈 聖人救山 易學智慧 唐明中興: 大屯火山一爆發 台北成為龐貝城 大屯火山岩漿庫已經滿到喉嚨 迫切的程度 超過我們的想像 白沙屯三媽祖遶境台北 為東方聖人唐明新民助選2026台北市長 搶救火山](https://www.youtube.com/watch?v=HyINyMlq9C8) — `subtitles/媽祖顯靈 聖人救山 易學智慧 唐明中興 大屯火山一爆發 台北成為龐貝城 大屯火山岩漿庫已經滿到喉嚨 迫切的程度 超過我們的想像 白沙屯三媽祖遶境台北 為東方聖人 [HyINyMlq9C8].srt`
 - [孫文興中 唐明中興 新民黨 新親民黨  新國民黨 唐宋發大家 宋楚瑜助青龍太子唐明新民回朝](https://www.youtube.com/watch?v=hhSJMc1Rgmg) — `subtitles/孫文興中 唐明中興 新民黨 新親民黨 新國民黨 唐宋發大家 宋楚瑜助青龍太子唐明新民回朝 [hhSJMc1Rgmg].srt`
 - [孫文興中 唐明中興 新民黨 新親民黨  新國民黨 唐宋發大家 宋楚瑜助青龍太子唐明新民回朝 卯午之間  厥象維離   真太子 鞹 假蔣孫   台北市長青綠合   鞹   唐武革郭 順天應人 紫薇聖人](https://www.youtube.com/watch?v=6RvNnoPDmME) — `subtitles/孫文興中 唐明中興 新民黨 新親民黨 新國民黨 唐宋發大家 宋楚瑜助青龍太子唐明新民回朝 卯午之間 厥象維離 真太子 鞹 假蔣孫 台北市長青綠合 鞹 唐武革郭 [6RvNnoPDmME].srt`
@@ -124,6 +125,7 @@ YouTube 頻道 [@minmingtarng](https://www.youtube.com/@minmingtarng) 影片的�
 - [懸崖勒仆馬PuMa  陣前換將臣唐明- 總統兒戲國事天際線 仆馬鼠戲城事髮際線 拜登毀滅台灣 大屯隨時爆發 危急存亡時刻 仆馬忽悠市民 犯罪學博士冒充都會學博士 安鼠安治起手勢 今日捉鼠明抓犯](https://www.youtube.com/watch?v=30H15-9LUFk) — `subtitles/懸崖勒仆馬PuMa 陣前換將臣唐明- 總統兒戲國事天際線 仆馬鼠戲城事髮際線 拜登毀滅台灣 大屯隨時爆發 危急存亡時刻 仆馬忽悠市民 犯罪學博士冒充都會學博士 [30H15-9LUFk].srt`
 - [懸崖勒仆馬PuMa  陣前換將臣唐明-總統兒戲國事天際線 仆馬鼠戲城事髮際線 拜登毀滅台灣 大屯隨時爆發 危急存亡時刻仆馬忽悠市民 犯罪學博士冒充都會學博士安鼠安治起手勢今日捉鼠明抓犯犯罪學長犯罪都](https://www.youtube.com/watch?v=A_KXZ3r5GkI) — `subtitles/懸崖勒仆馬PuMa 陣前換將臣唐明-總統兒戲國事天際線 仆馬鼠戲城事髮際線 拜登毀滅台灣 大屯隨時爆發 危急存亡時刻仆馬忽悠市民 犯罪學博士冒充都會學博士安鼠安 [A_KXZ3r5GkI].srt`
 - [我行我來 - 2026台北市長  :  孫文興中  唐明中興 中國而今有聖人 四夷重譯稱天子](https://www.youtube.com/watch?v=lNa4GgwNA_M) — `subtitles/我行我來 - 2026台北市長 孫文興中 唐明中興 中國而今有聖人 四夷重譯稱天子 [lNa4GgwNA_M].srt`
+- [我行我來 -2026台北市長: 孫文興中  唐明中興 中國而今有聖人 四夷重譯稱天子 肉包打狗郭萬安 人肉包子沈伯洋- 赣南子弟 經國核心 真太子 唐明新民 PK 假蔣孫 郭蔣萬安 - 南皇北習皇習會](https://www.youtube.com/watch?v=1I0hfun683E) — `subtitles/我行我來 -2026台北市長 孫文興中 唐明中興 中國而今有聖人 四夷重譯稱天子 肉包打狗郭萬安 人肉包子沈伯洋- 赣南子弟 經國核心 真太子 唐明新民 PK [1I0hfun683E].srt`
 - [我行我來2026台北市長  孫文興中  唐明中興 中國而今有聖人 四夷重譯稱天子](https://www.youtube.com/watch?v=BoCFsfxd-Fo) — `subtitles/我行我來2026台北市長 孫文興中 唐明中興 中國而今有聖人 四夷重譯稱天子 [BoCFsfxd-Fo].srt`
 - [我行我來2026台北市長  孫文興中  唐明中興 中國而今有聖人 四夷重譯稱天子 肉包打狗郭萬安  人肉包子沈伯洋 赣南子弟 經國核心 真太子 唐明新民 PK 假蔣孫 郭蔣萬安   南皇北習皇習會 ㊣](https://www.youtube.com/watch?v=PLC1lvYd66o) — `subtitles/我行我來2026台北市長 孫文興中 唐明中興 中國而今有聖人 四夷重譯稱天子 肉包打狗郭萬安 人肉包子沈伯洋 赣南子弟 經國核心 真太子 唐明新民 PK 假蔣孫 [PLC1lvYd66o].srt`
 - [拒不受拜 蔣經國香爐搖擺不受馬英九跪拜&法鼓山紅繩擺蕩不受鄭麗文祈福](https://www.youtube.com/watch?v=2lnqmY1-7Os) — `subtitles/拒不受拜 蔣經國香爐搖擺不受馬英九跪拜&法鼓山紅繩擺蕩不受鄭麗文祈福 [2lnqmY1-7Os].srt`
