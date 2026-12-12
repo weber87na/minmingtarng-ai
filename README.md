@@ -12,7 +12,7 @@ YouTube 頻道 [@minmingtarng](https://www.youtube.com/@minmingtarng) 影片的�
 
 - 產生方式：本機 Whisper（faster-whisper large-v3-turbo）轉錄，轉台灣繁體並以頻道專名詞表校對
 - 字幕為 AI 轉錄，可能有誤聽與專有名詞錯誤，引用前請對照原影片
-- 進度：211 / 236 支（持續補齊中）
+- 進度：215 / 236 支（持續補齊中）
 
 ## 唐新民風格 Skill
 
@@ -71,6 +71,7 @@ YouTube 頻道 [@minmingtarng](https://www.youtube.com/@minmingtarng) 影片的�
 - [北市長  皇習會 紫薇新民 順天休命](https://www.youtube.com/watch?v=pzj7_99i0nk) — `subtitles/北市長 皇習會 紫薇新民 順天休命 [pzj7_99i0nk].srt`
 - [南皇北習皇習會 ㊣ 玉兔金雞唐鄭會](https://www.youtube.com/watch?v=0zpo3-KezUY) — `subtitles/南皇北習皇習會 ㊣ 玉兔金雞唐鄭會 [0zpo3-KezUY].srt`
 - [南皇北習皇習會 ㊣ 玉兔金雞唐鄭會](https://www.youtube.com/watch?v=p8jDt0RmQOE) — `subtitles/南皇北習皇習會 ㊣ 玉兔金雞唐鄭會 [p8jDt0RmQOE].srt`
+- [南皇北習皇習會 ㊣ 玉兔金雞唐鄭會: 馬英九稱王只合在秦州 戰龍老猴金溥聰又入秦 地震火山台海大戰複合災難 市長無能作秀 市民斷子絕孫  犯我强尚-   雙羽主足翁頭白 南皇北習皇習會 百靈來朝羽皇王](https://www.youtube.com/watch?v=-B2UOE3mGqs) — `subtitles/南皇北習皇習會 ㊣ 玉兔金雞唐鄭會 馬英九稱王只合在秦州 戰龍老猴金溥聰又入秦 地震火山台海大戰複合災難 市長無能作秀 市民斷子絕孫 犯我强尚- 雙羽主足翁頭白 [-B2UOE3mGqs].srt`
 - [南皇北習皇習會 三勢操盤張俊宏 相將玉兔漸東升 台北市長唐新民](https://www.youtube.com/watch?v=0L1yFBQgtkM) — `subtitles/南皇北習皇習會 三勢操盤張俊宏 相將玉兔漸東升 台北市長唐新民 [0L1yFBQgtkM].srt`
 - [南皇北習皇習會 三勢盟衝決封鎖](https://www.youtube.com/watch?v=FbluD4driGE) — `subtitles/南皇北習皇習會 三勢盟衝決封鎖 [FbluD4driGE].srt`
 - [南皇北習皇習會 三勢盟衝決封鎖 ::毀滅台灣共濟特務: 沉入白洋沈伯洋已政治死亡!! 若不易將唐明新民: 綠營全歼! 曹賴殉葬!!](https://www.youtube.com/watch?v=35L_mUj2yVg) — `subtitles/南皇北習皇習會 三勢盟衝決封鎖 毀滅台灣共濟特務 沉入白洋沈伯洋已政治死亡!! 若不易將唐明新民 綠營全歼! 曹賴殉葬!! [35L_mUj2yVg].srt`
@@ -162,6 +163,7 @@ YouTube 頻道 [@minmingtarng](https://www.youtube.com/@minmingtarng) 影片的�
 - [為全國民爭人格   為蔣家人清門戶  媽祖的慈悲  聖人的護佑  救台灣力量   權力與能量 山印已亮 磁場開啟 接通者生](https://www.youtube.com/watch?v=AiJnfpBv16Q) — `subtitles/為全國民爭人格 為蔣家人清門戶 媽祖的慈悲 聖人的護佑 救台灣力量 權力與能量 山印已亮 磁場開啟 接通者生 [AiJnfpBv16Q].srt`
 - [玉兔月上主 青團青青草   藍白綠通吃   中興少主 2026大選舉大成功](https://www.youtube.com/watch?v=TMNZ_EI6pWY) — `subtitles/玉兔月上主 青團青青草 藍白綠通吃 中興少主 2026大選舉大成功 [TMNZ_EI6pWY].srt`
 - [玉兔金雞唐鄭會](https://www.youtube.com/watch?v=pTUO7jcv8Uc) — `subtitles/玉兔金雞唐鄭會 [pTUO7jcv8Uc].srt`
+- [玉兔金雞唐鄭會: 馬英九稱王只合在秦州 戰龍老猴金溥聰又入秦 地震火山台海大戰複合災難 市長無能作秀 市民斷子絕孫 - 指鹿為馬 說馬成鹿 犯我强尚  去毛革郭皇習會 雙羽主足翁頭白 南皇北習皇習會](https://www.youtube.com/watch?v=KYgTqJzegv8) — `subtitles/玉兔金雞唐鄭會 馬英九稱王只合在秦州 戰龍老猴金溥聰又入秦 地震火山台海大戰複合災難 市長無能作秀 市民斷子絕孫 - 指鹿為馬 說馬成鹿 犯我强尚 去毛革郭皇習 [KYgTqJzegv8].srt`
 - [玉兔金雞會  PK  金劍金小刀 :  1988 東邊門裡伏金劍  2026 戰龍老猴又入秦   -航太神兵 相將玉兔 唐明新民 -  二次大戰日本 大海沉沉日已過 vs 三次大戰中共 金烏隱匿白洋中](https://www.youtube.com/watch?v=Nx1W7TVa97w) — `subtitles/玉兔金雞會 PK 金劍金小刀 1988 東邊門裡伏金劍 2026 戰龍老猴又入秦 -航太神兵 相將玉兔 唐明新民 - 二次大戰日本 大海沉沉日已過 vs 三次大 [Nx1W7TVa97w].srt`
 - [玉兔金雞會  PK  金劍金小刀   1988 東邊門裡伏金劍  2026 戰龍老猴又入秦](https://www.youtube.com/watch?v=CutQP6GpzWE) — `subtitles/玉兔金雞會 PK 金劍金小刀 1988 東邊門裡伏金劍 2026 戰龍老猴又入秦 [CutQP6GpzWE].srt`
 - [玉兔金雞會  PK  金劍金小刀 :   1988 東邊門裡伏金劍  2026 戰龍老猴又入秦](https://www.youtube.com/watch?v=ez3sds3K3p0) — `subtitles/玉兔金雞會 PK 金劍金小刀 1988 東邊門裡伏金劍 2026 戰龍老猴又入秦 [ez3sds3K3p0].srt`
@@ -197,6 +199,7 @@ YouTube 頻道 [@minmingtarng](https://www.youtube.com/@minmingtarng) 影片的�
 - [紫薇聖人救世主現身台北參選2026台北市長 搶救第六次生物大滅絕 決戰滅世希夷沉人白洋沈伯洋 :  有客西來共濟特務執行拜登毀滅台灣方案-2005英國倫敦共濟會 地球物理事件 大屯火山海底火山兩端爆發](https://www.youtube.com/watch?v=e0nxeS7L_gY) — `subtitles/紫薇聖人救世主現身台北參選2026台北市長 搶救第六次生物大滅絕 決戰滅世希夷沉人白洋沈伯洋 有客西來共濟特務執行拜登毀滅台灣方案-2005英國倫敦共濟會 地球 [e0nxeS7L_gY].srt`
 - [肉包打狗郭萬安  人肉包子沈伯洋 赣南子弟 經國核心 真太子 唐明新民 PK 假蔣孫 郭蔣萬安](https://www.youtube.com/watch?v=K8sTjn8xnNo) — `subtitles/肉包打狗郭萬安 人肉包子沈伯洋 赣南子弟 經國核心 真太子 唐明新民 PK 假蔣孫 郭蔣萬安 [K8sTjn8xnNo].srt`
 - [肉包打狗郭萬安  人肉包子沈伯洋 赣南子弟 經國核心 真太子 唐明新民 PK 假蔣孫 郭蔣萬安](https://www.youtube.com/watch?v=hME5Dmo4R6g) — `subtitles/肉包打狗郭萬安 人肉包子沈伯洋 赣南子弟 經國核心 真太子 唐明新民 PK 假蔣孫 郭蔣萬安 [hME5Dmo4R6g].srt`
+- [肉包打狗郭萬安  人肉包子沈伯洋-赣南子弟 經國核心 真太子 唐明新民 PK 假蔣孫 郭蔣萬安-南皇北習皇習會㊣玉兔金雞唐鄭會 馬英九稱王只合在秦州 戰龍老猴金溥聰又入秦 地震火山台海大戰複合災難](https://www.youtube.com/watch?v=cSK3SAihmoo) — `subtitles/肉包打狗郭萬安 人肉包子沈伯洋-赣南子弟 經國核心 真太子 唐明新民 PK 假蔣孫 郭蔣萬安-南皇北習皇習會㊣玉兔金雞唐鄭會 馬英九稱王只合在秦州 戰龍老猴金溥 [cSK3SAihmoo].srt`
 - [航太神兵 相將玉兔 唐明新民   二次大戰日本 大海沉沉日已過 vs 三次大戰中共 金烏隱匿白洋中](https://www.youtube.com/watch?v=JAFfRLOh_B8) — `subtitles/航太神兵 相將玉兔 唐明新民 二次大戰日本 大海沉沉日已過 vs 三次大戰中共 金烏隱匿白洋中 [JAFfRLOh_B8].srt`
 - [航太神兵 相將玉兔 唐明新民   二次大戰日本 大海沉沉日已過 vs 三次大戰中共 金烏隱匿白洋中](https://www.youtube.com/watch?v=i75TOGbBQVk) — `subtitles/航太神兵 相將玉兔 唐明新民 二次大戰日本 大海沉沉日已過 vs 三次大戰中共 金烏隱匿白洋中 [i75TOGbBQVk].srt`
 - [航太神兵 相將玉兔 唐明新民  :   二次大戰日本 大海沉沉日已過  vs  三次大戰中共 金烏隱匿白洋中;   青團尚青草 公民團體三勢盟  青青草自田間出  - 真太子唐新民 PK 假蔣孫郭萬安](https://www.youtube.com/watch?v=Mi8kOmfb0sU) — `subtitles/航太神兵 相將玉兔 唐明新民 二次大戰日本 大海沉沉日已過 vs 三次大戰中共 金烏隱匿白洋中; 青團尚青草 公民團體三勢盟 青青草自田間出 - 真太子唐新民 [Mi8kOmfb0sU].srt`
@@ -231,6 +234,7 @@ YouTube 頻道 [@minmingtarng](https://www.youtube.com/@minmingtarng) 影片的�
 - [预邀请函和参会回执 從『三星堆考古謎思』締造『中华奇蹟』的共同文化『尚書尚朝 皇家尚學』的中原真龍天子 東方聖人從蔣經國『台灣文革』搶救回來的『台灣奇蹟』 202605](https://www.youtube.com/watch?v=O2ff4-AtTaE) — `subtitles/预邀请函和参会回执 從『三星堆考古謎思』締造『中华奇蹟』的共同文化『尚書尚朝 皇家尚學』的中原真龍天子 東方聖人從蔣經國『台灣文革』搶救回來的『台灣奇蹟』 20 [O2ff4-AtTaE].srt`
 - [预邀请函和参会回执 聖人天子唐明台北政經奇蹟化台灣毀滅危機為台北奇蹟轉機 202605](https://www.youtube.com/watch?v=rvBqlGlQwhk) — `subtitles/预邀请函和参会回执 聖人天子唐明台北政經奇蹟化台灣毀滅危機為台北奇蹟轉機 202605 [rvBqlGlQwhk].srt`
 - [馬習會? 鄭習會,皇習會! 馬英九稱王只合在秦州 戰龍老猴金溥聰又入秦:  地震火山台海大戰複合災難 市長無能作秀 市民斷子絕孫](https://www.youtube.com/watch?v=qIFue96wivw) — `subtitles/馬習會 鄭習會,皇習會! 馬英九稱王只合在秦州 戰龍老猴金溥聰又入秦 地震火山台海大戰複合災難 市長無能作秀 市民斷子絕孫 [qIFue96wivw].srt`
+- [馬習會? 鄭習會,皇習會!馬英九稱王只合在秦州 戰龍老猴金溥聰又入秦: 地震火山台海大戰複合災難 市長無能作秀 市民斷子絕孫!  說馬成鹿 犯我强尚 去毛革郭: 皇習會 雙羽主足翁頭白 南皇北習皇習會](https://www.youtube.com/watch?v=Q4ATTAw0HKo) — `subtitles/馬習會 鄭習會,皇習會!馬英九稱王只合在秦州 戰龍老猴金溥聰又入秦 地震火山台海大戰複合災難 市長無能作秀 市民斷子絕孫! 說馬成鹿 犯我强尚 去毛革郭 皇習會 [Q4ATTAw0HKo].srt`
 - [馬英九稱王只合在秦州 戰龍老猴金溥聰又入秦 地震火山台海大戰複合災難 市長無能作秀 市民斷子絕孫](https://www.youtube.com/watch?v=SpPP-qutg48) — `subtitles/馬英九稱王只合在秦州 戰龍老猴金溥聰又入秦 地震火山台海大戰複合災難 市長無能作秀 市民斷子絕孫 [SpPP-qutg48].srt`
 - [高爾夫元小元飛盤大元飛環示範](https://www.youtube.com/watch?v=-ptLyWikmwY) — `subtitles/高爾夫元小元飛盤大元飛環示範 [-ptLyWikmwY].srt`
 - [高爾夫元小元飛盤大元飛環示範](https://www.youtube.com/watch?v=KebF0NyfYt4) — `subtitles/高爾夫元小元飛盤大元飛環示範 [KebF0NyfYt4].srt`
